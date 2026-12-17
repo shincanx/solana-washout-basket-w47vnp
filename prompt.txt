@@ -1,0 +1,1 @@
+Build a robust hourly Solana trading bot for the make.fun Free Solana 72h bounty that beats the previous entry's dev PnL with controlled drawdown, iterating measured strategy variants on the kit dev data.
